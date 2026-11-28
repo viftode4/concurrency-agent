@@ -1,0 +1,1 @@
+{"known_bug_types": ["deadlock"], "explanation": "Thread A acquires m1 then m2, thread B acquires m2 then m1 — circular wait causes deadlock."}

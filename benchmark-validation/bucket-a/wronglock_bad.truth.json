@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "data_race"
+  ],
+  "explanation": "Two threads protect the same shared variable (dataValue) with different locks (dataLock vs thisLock).",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/wronglock_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: data_race; 1 reports in 15/15 runs; 1 unique race locations",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["data_race"],
+  "description": "Concurrent unsynchronized access to a shared map in Go."
+}

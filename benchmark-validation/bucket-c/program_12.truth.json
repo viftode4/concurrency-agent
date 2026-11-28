@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "order_violation"
+  ],
+  "explanation": "Thread 2 dereferences mThread before main assigns it after pthread_create, causing a NULL dereference under certain interleavings.",
+  "origin_bucket": "C",
+  "origin_source": "human_authored",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

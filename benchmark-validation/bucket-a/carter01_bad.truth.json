@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Readers-writer style ABBA deadlock: t1 holds l (acquired when A==1) and waits to re-acquire m; t2 holds m and blocks trying to acquire l. Circular wait between m and l.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/carter01_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: deadlock; 1 reports in 15/15 runs",
+    "controlled": "bugs detected: deadlock; meta-deadlock on threads ['1', '2']; 3/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

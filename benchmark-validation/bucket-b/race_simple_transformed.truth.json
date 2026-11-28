@@ -1,0 +1,19 @@
+{
+  "known_bug_types": [
+    "data_race"
+  ],
+  "explanation": "Unprotected concurrent increment of a shared counter by multiple threads.",
+  "origin_bucket": "B",
+  "origin_source": "benchmarks/bugs/race_simple.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

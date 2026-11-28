@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "All shared stats updates are serialized through a single mutex; only thread-local state is touched outside locks.",
+  "origin_bucket": "C",
+  "origin_source": "codex_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

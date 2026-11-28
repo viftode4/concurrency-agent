@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Correct bounded producer-consumer: all shared state protected by mutex, while-loops guard spurious wakeup, done flag with broadcast for clean shutdown.",
+  "origin_bucket": "C",
+  "origin_source": "gemini_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "bugs detected: deadlock; meta-deadlock on threads ['1', '2', '3', '4', '5', '6']; 5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

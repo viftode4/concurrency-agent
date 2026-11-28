@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Classic AB/BA lock ordering: thread1 locks a\u2192b, thread2 locks b\u2192a.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/deadlock01_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: deadlock; 1 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "data_race"
+  ],
+  "explanation": "Producer/consumer synchronize per-slot writes but update shared cursors g_write_cursor and g_read_cursor without synchronization.",
+  "origin_bucket": "C",
+  "origin_source": "codex_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: data_race; 31 reports in 15/15 runs; 1 unique race locations",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

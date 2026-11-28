@@ -1,0 +1,1068 @@
+{
+  "version": "1.0",
+  "generated_by": "setup_bucket_a.py",
+  "buckets": {
+    "A": {
+      "description": "Public Canonical \u2014 existing public benchmark files",
+      "entries": [
+        {
+          "file": "bucket-a/sync01_bad.c",
+          "truth": "bucket-a/sync01_bad.truth.json",
+          "origin_source": "sctbench/eval/sync01_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/sync02_bad.c",
+          "truth": "bucket-a/sync02_bad.truth.json",
+          "origin_source": "sctbench/eval/sync02_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/carter01_bad.c",
+          "truth": "bucket-a/carter01_bad.truth.json",
+          "origin_source": "sctbench/eval/carter01_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/fsbench_bad.c",
+          "truth": "bucket-a/fsbench_bad.truth.json",
+          "origin_source": "sctbench/eval/fsbench_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/wronglock_bad.c",
+          "truth": "bucket-a/wronglock_bad.truth.json",
+          "origin_source": "sctbench/eval/wronglock_bad.c",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/lazy01_bad.c",
+          "truth": "bucket-a/lazy01_bad.truth.json",
+          "origin_source": "sctbench/eval/lazy01_bad.c",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/race_simple.c",
+          "truth": "bucket-a/race_simple.truth.json",
+          "origin_source": "benchmarks/bugs/race_simple.c",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/race_flag.c",
+          "truth": "bucket-a/race_flag.truth.json",
+          "origin_source": "benchmarks/bugs/race_flag.c",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/deadlock01_bad.c",
+          "truth": "bucket-a/deadlock01_bad.truth.json",
+          "origin_source": "sctbench/eval/deadlock01_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/din_phil2_sat.c",
+          "truth": "bucket-a/din_phil2_sat.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil2_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/din_phil3_sat.c",
+          "truth": "bucket-a/din_phil3_sat.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil3_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/din_phil4_sat.c",
+          "truth": "bucket-a/din_phil4_sat.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil4_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/din_phil5_sat.c",
+          "truth": "bucket-a/din_phil5_sat.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil5_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/din_phil6_sat.c",
+          "truth": "bucket-a/din_phil6_sat.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil6_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/din_phil7_sat.c",
+          "truth": "bucket-a/din_phil7_sat.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil7_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/deadlock_simple.c",
+          "truth": "bucket-a/deadlock_simple.truth.json",
+          "origin_source": "benchmarks/bugs/deadlock_simple.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/account_bad.c",
+          "truth": "bucket-a/account_bad.truth.json",
+          "origin_source": "sctbench/eval/account_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/queue_bad.c",
+          "truth": "bucket-a/queue_bad.truth.json",
+          "origin_source": "sctbench/eval/queue_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/stack_bad.c",
+          "truth": "bucket-a/stack_bad.truth.json",
+          "origin_source": "sctbench/eval/stack_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/arithmetic_prog_bad.c",
+          "truth": "bucket-a/arithmetic_prog_bad.truth.json",
+          "origin_source": "sctbench/eval/arithmetic_prog_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/atomicity_violation.c",
+          "truth": "bucket-a/atomicity_violation.truth.json",
+          "origin_source": "benchmarks/bugs/atomicity_violation.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/order_violation.c",
+          "truth": "bucket-a/order_violation.truth.json",
+          "origin_source": "benchmarks/bugs/order_violation.c",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/bank_account.c",
+          "truth": "bucket-a/bank_account.truth.json",
+          "origin_source": "benchmarks/bugs/bank_account.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/producer_consumer.c",
+          "truth": "bucket-a/producer_consumer.truth.json",
+          "origin_source": "benchmarks/bugs/producer_consumer.c",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/sb.c",
+          "truth": "bucket-a/sb.truth.json",
+          "origin_source": "litmus/eval/sb.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/mp.c",
+          "truth": "bucket-a/mp.truth.json",
+          "origin_source": "litmus/eval/mp.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/lb.c",
+          "truth": "bucket-a/lb.truth.json",
+          "origin_source": "litmus/eval/lb.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/iriw.c",
+          "truth": "bucket-a/iriw.truth.json",
+          "origin_source": "litmus/eval/iriw.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/2plus2w.c",
+          "truth": "bucket-a/2plus2w.truth.json",
+          "origin_source": "litmus/eval/2plus2w.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/cowr.c",
+          "truth": "bucket-a/cowr.truth.json",
+          "origin_source": "litmus/eval/cowr.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/val05_clean.c",
+          "truth": "bucket-a/val05_clean.truth.json",
+          "origin_source": "validation/val05_clean.c",
+          "known_bug_types": [],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/val06_clean.c",
+          "truth": "bucket-a/val06_clean.truth.json",
+          "origin_source": "validation/val06_clean.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/simple1_clean.c",
+          "truth": "bucket-a/simple1_clean.truth.json",
+          "origin_source": "sctbench/inspect/simple1.c",
+          "known_bug_types": [],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/bounded_buffer_clean.c",
+          "truth": "bucket-a/bounded_buffer_clean.truth.json",
+          "origin_source": "sctbench/inspect/boundedBuffer.c",
+          "known_bug_types": [],
+          "split": "dev"
+        },
+        {
+          "file": "bucket-a/spinlock_clean.c",
+          "truth": "bucket-a/spinlock_clean.truth.json",
+          "origin_source": "litmus/ordering-bench/spinlock.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/atomic_counter_clean.c",
+          "truth": "bucket-a/atomic_counter_clean.truth.json",
+          "origin_source": "litmus/ordering-bench/counter.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/seqlock_clean.c",
+          "truth": "bucket-a/seqlock_clean.truth.json",
+          "origin_source": "litmus/ordering-bench/seqlock.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/mp_fixed_clean.c",
+          "truth": "bucket-a/mp_fixed_clean.truth.json",
+          "origin_source": "litmus/eval/mp_fixed.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/sb_seqcst_clean.c",
+          "truth": "bucket-a/sb_seqcst_clean.truth.json",
+          "origin_source": "litmus/ordering-bench/sb_seqcst.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        },
+        {
+          "file": "bucket-a/mp_seqcst_clean.c",
+          "truth": "bucket-a/mp_seqcst_clean.truth.json",
+          "origin_source": "litmus/ordering-bench/mp_seqcst.c",
+          "known_bug_types": [],
+          "split": "test_public"
+        }
+      ]
+    },
+    "B": {
+      "description": "Public Transformed \u2014 semantics-preserving transforms of Bucket A",
+      "entries": [
+        {
+          "file": "bucket-b/2plus2w_transformed.c",
+          "truth": "bucket-b/2plus2w_transformed.truth.json",
+          "origin_source": "litmus/eval/2plus2w.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/account_bad_transformed.c",
+          "truth": "bucket-b/account_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/account_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create"
+          ]
+        },
+        {
+          "file": "bucket-b/arithmetic_prog_bad_transformed.c",
+          "truth": "bucket-b/arithmetic_prog_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/arithmetic_prog_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_cond_wait",
+            "wrap_pthread_cond_signal",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/atomic_counter_clean_transformed.c",
+          "truth": "bucket-b/atomic_counter_clean_transformed.truth.json",
+          "origin_source": "litmus/ordering-bench/counter.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/atomicity_violation_transformed.c",
+          "truth": "bucket-b/atomicity_violation_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/atomicity_violation.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/bank_account_transformed.c",
+          "truth": "bucket-b/bank_account_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/bank_account.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/bounded_buffer_clean_transformed.c",
+          "truth": "bucket-b/bounded_buffer_clean_transformed.truth.json",
+          "origin_source": "sctbench/inspect/boundedBuffer.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_mutex_destroy",
+            "wrap_pthread_cond_wait",
+            "wrap_pthread_cond_signal",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/carter01_bad_transformed.c",
+          "truth": "bucket-b/carter01_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/carter01_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/cowr_transformed.c",
+          "truth": "bucket-b/cowr_transformed.truth.json",
+          "origin_source": "litmus/eval/cowr.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/deadlock01_bad_transformed.c",
+          "truth": "bucket-b/deadlock01_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/deadlock01_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/deadlock_simple_transformed.c",
+          "truth": "bucket-b/deadlock_simple_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/deadlock_simple.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/din_phil2_sat_transformed.c",
+          "truth": "bucket-b/din_phil2_sat_transformed.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil2_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/din_phil3_sat_transformed.c",
+          "truth": "bucket-b/din_phil3_sat_transformed.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil3_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/din_phil4_sat_transformed.c",
+          "truth": "bucket-b/din_phil4_sat_transformed.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil4_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/din_phil5_sat_transformed.c",
+          "truth": "bucket-b/din_phil5_sat_transformed.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil5_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/din_phil6_sat_transformed.c",
+          "truth": "bucket-b/din_phil6_sat_transformed.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil6_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/din_phil7_sat_transformed.c",
+          "truth": "bucket-b/din_phil7_sat_transformed.truth.json",
+          "origin_source": "sctbench/dining-phil/din_phil7_sat.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/fsbench_bad_transformed.c",
+          "truth": "bucket-b/fsbench_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/fsbench_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_mutex_destroy",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/iriw_transformed.c",
+          "truth": "bucket-b/iriw_transformed.truth.json",
+          "origin_source": "litmus/eval/iriw.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/lazy01_bad_transformed.c",
+          "truth": "bucket-b/lazy01_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/lazy01_bad.c",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/lb_transformed.c",
+          "truth": "bucket-b/lb_transformed.truth.json",
+          "origin_source": "litmus/eval/lb.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/mp_transformed.c",
+          "truth": "bucket-b/mp_transformed.truth.json",
+          "origin_source": "litmus/eval/mp.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/mp_fixed_clean_transformed.c",
+          "truth": "bucket-b/mp_fixed_clean_transformed.truth.json",
+          "origin_source": "litmus/eval/mp_fixed.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/mp_seqcst_clean_transformed.c",
+          "truth": "bucket-b/mp_seqcst_clean_transformed.truth.json",
+          "origin_source": "litmus/ordering-bench/mp_seqcst.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/order_violation_transformed.c",
+          "truth": "bucket-b/order_violation_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/order_violation.c",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/producer_consumer_transformed.c",
+          "truth": "bucket-b/producer_consumer_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/producer_consumer.c",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/queue_bad_transformed.c",
+          "truth": "bucket-b/queue_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/queue_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/race_flag_transformed.c",
+          "truth": "bucket-b/race_flag_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/race_flag.c",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/race_simple_transformed.c",
+          "truth": "bucket-b/race_simple_transformed.truth.json",
+          "origin_source": "benchmarks/bugs/race_simple.c",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/sb_transformed.c",
+          "truth": "bucket-b/sb_transformed.truth.json",
+          "origin_source": "litmus/eval/sb.c",
+          "known_bug_types": [
+            "weak_memory"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/sb_seqcst_clean_transformed.c",
+          "truth": "bucket-b/sb_seqcst_clean_transformed.truth.json",
+          "origin_source": "litmus/ordering-bench/sb_seqcst.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/seqlock_clean_transformed.c",
+          "truth": "bucket-b/seqlock_clean_transformed.truth.json",
+          "origin_source": "litmus/ordering-bench/seqlock.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/simple1_clean_transformed.c",
+          "truth": "bucket-b/simple1_clean_transformed.truth.json",
+          "origin_source": "sctbench/inspect/simple1.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_mutex_destroy",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/spinlock_clean_transformed.c",
+          "truth": "bucket-b/spinlock_clean_transformed.truth.json",
+          "origin_source": "litmus/ordering-bench/spinlock.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/stack_bad_transformed.c",
+          "truth": "bucket-b/stack_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/stack_bad.c",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/sync01_bad_transformed.c",
+          "truth": "bucket-b/sync01_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/sync01_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_cond_wait",
+            "wrap_pthread_cond_signal",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/sync02_bad_transformed.c",
+          "truth": "bucket-b/sync02_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/sync02_bad.c",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_cond_wait",
+            "wrap_pthread_cond_signal",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/val05_clean_transformed.c",
+          "truth": "bucket-b/val05_clean_transformed.truth.json",
+          "origin_source": "validation/val05_clean.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/val06_clean_transformed.c",
+          "truth": "bucket-b/val06_clean_transformed.truth.json",
+          "origin_source": "validation/val06_clean.c",
+          "known_bug_types": [],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_cond_wait",
+            "wrap_pthread_cond_signal",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        },
+        {
+          "file": "bucket-b/wronglock_bad_transformed.c",
+          "truth": "bucket-b/wronglock_bad_transformed.truth.json",
+          "origin_source": "sctbench/eval/wronglock_bad.c",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_transformed",
+          "transform_chain": [
+            "rename_identifiers",
+            "wrap_pthread_mutex_lock",
+            "wrap_pthread_mutex_unlock",
+            "wrap_pthread_mutex_init",
+            "wrap_pthread_create",
+            "wrap_pthread_join"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "description": "Novel Synthetic \u2014 new programs, human-verified",
+      "entries": [
+        {
+          "file": "bucket-c/program_01.c",
+          "truth": "bucket-c/program_01.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_02.c",
+          "truth": "bucket-c/program_02.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_03.c",
+          "truth": "bucket-c/program_03.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "data_race"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_04.c",
+          "truth": "bucket-c/program_04.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_05.c",
+          "truth": "bucket-c/program_05.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_06.c",
+          "truth": "bucket-c/program_06.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "deadlock"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_07.c",
+          "truth": "bucket-c/program_07.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "atomicity_violation"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_08.c",
+          "truth": "bucket-c/program_08.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [
+            "order_violation"
+          ],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_09.c",
+          "truth": "bucket-c/program_09.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [],
+          "split": "test_novel",
+          "transform_chain": []
+        },
+        {
+          "file": "bucket-c/program_10.c",
+          "truth": "bucket-c/program_10.truth.json",
+          "origin_source": "codex_generated",
+          "known_bug_types": [],
+          "split": "test_novel",
+          "transform_chain": []
+        }
+      ]
+    }
+  }
+}

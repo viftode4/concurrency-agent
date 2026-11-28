@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "order_violation"
+  ],
+  "explanation": "Producer-consumer with missing synchronization; consumer may read before producer writes.",
+  "origin_bucket": "A",
+  "origin_source": "benchmarks/bugs/producer_consumer.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: data_race; 1 reports in 15/15 runs; 1 unique race locations",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

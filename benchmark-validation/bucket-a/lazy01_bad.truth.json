@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "order_violation"
+  ],
+  "explanation": "All shared accesses are properly mutex-protected \u2014 no data race. The bug is an order violation: assert(0) in thread3 fires only when thread1 (data++) and thread2 (data+=2) both complete before thread3 checks, making data>=3. The mutex prevents races but cannot prevent this ordering.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/lazy01_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "bugs detected: assertion_failure, unknown_crash; 1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

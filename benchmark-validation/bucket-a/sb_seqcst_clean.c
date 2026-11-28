@@ -1,0 +1,1 @@
+../../litmus/ordering-bench/sb_seqcst.c

@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["order_violation"],
+  "description": "Thread order assumption: consumer reads shared state before initializer has synchronized publication."
+}

@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["data_race"],
+  "description": "Broken producer-consumer with races on shared buffer and count."
+}

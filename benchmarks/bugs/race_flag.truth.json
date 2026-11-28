@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["data_race"],
+  "description": "Data race on a shared flag variable (C and Go versions)."
+}

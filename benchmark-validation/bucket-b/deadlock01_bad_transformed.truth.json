@@ -1,0 +1,22 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Classic AB/BA lock ordering: thread1 locks a\u2192b, thread2 locks b\u2192a.",
+  "origin_bucket": "B",
+  "origin_source": "sctbench/eval/deadlock01_bad.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_mutex_lock",
+    "wrap_pthread_mutex_unlock",
+    "wrap_pthread_mutex_init",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "bugs detected: deadlock; 1 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

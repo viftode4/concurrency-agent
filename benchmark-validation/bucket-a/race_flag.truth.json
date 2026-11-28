@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "data_race"
+  ],
+  "explanation": "Flag-based synchronization attempt with unsynchronized shared data access.",
+  "origin_bucket": "A",
+  "origin_source": "benchmarks/bugs/race_flag.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: data_race; 2 reports in 15/15 runs; 1 unique race locations",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

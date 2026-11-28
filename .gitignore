@@ -1,0 +1,27 @@
+# Build outputs
+/target/
+/build/
+/out/
+*.o
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.grepai/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

@@ -1,0 +1,1 @@
+{"known_bug_types": ["deadlock"], "explanation": "Workers acquire their own lock then busy-wait, then try to acquire the next worker's lock in a cycle, creating a circular wait deadlock. Note: TSan may report data_race on the unprotected ready_count spin."}

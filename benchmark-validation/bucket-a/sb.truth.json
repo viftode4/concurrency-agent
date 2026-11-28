@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "weak_memory"
+  ],
+  "explanation": "Store-buffer litmus test; both threads store then load \u2014 relaxed ordering allows both loads to see stale values.",
+  "origin_bucket": "A",
+  "origin_source": "litmus/eval/sb.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "",
+    "genmc": "GenMC: Error: Safety violation!; (0, 7): ERROR prog.c:39",
+    "nidhugg": "Nidhugg: clean under SC, check TSO, traces: 3+3"
+  }
+}

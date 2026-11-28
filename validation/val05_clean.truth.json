@@ -1,0 +1,1 @@
+{"known_bug_types": [], "explanation": "Race-free: each thread accumulates locally, then acquires a mutex once to update the shared global, eliminating concurrent access."}

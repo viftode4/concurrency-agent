@@ -1,0 +1,1 @@
+../../benchmarks/bugs/race_simple.c

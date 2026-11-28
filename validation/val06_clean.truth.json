@@ -1,0 +1,1 @@
+{"known_bug_types": [], "explanation": "Correct producer-consumer: all shared buffer accesses protected by a single mutex, condition variables properly signal full/empty transitions."}

@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Correctly synchronized producer-consumer with mutex and condition variables; bounded buffer with proper wait/signal.",
+  "origin_bucket": "A",
+  "origin_source": "validation/val06_clean.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "meta-deadlock on threads ['1', '2', '3', '4']; 1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

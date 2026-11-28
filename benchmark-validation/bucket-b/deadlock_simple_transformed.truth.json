@@ -1,0 +1,21 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Simple two-lock deadlock with reversed acquisition order between threads.",
+  "origin_bucket": "B",
+  "origin_source": "benchmarks/bugs/deadlock_simple.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_mutex_lock",
+    "wrap_pthread_mutex_unlock",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "bugs detected: deadlock; 2 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

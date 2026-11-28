@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Consumer acquires queue then stats, while rebalance acquires stats then queue; opposing lock order can deadlock.",
+  "origin_bucket": "C",
+  "origin_source": "codex_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: deadlock; 15 reports in 15/15 runs",
+    "controlled": "bugs detected: deadlock; meta-deadlock on threads ['1', '2', '3']; 5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "known_bug_types": [
+    "atomicity_violation"
+  ],
+  "explanation": "Concurrent deposit/withdraw/check on shared balance; assertion depends on interleaving order of mutex-protected sections.",
+  "origin_bucket": "B",
+  "origin_source": "sctbench/eval/account_bad.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_mutex_lock",
+    "wrap_pthread_mutex_unlock",
+    "wrap_pthread_mutex_init",
+    "wrap_pthread_create"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

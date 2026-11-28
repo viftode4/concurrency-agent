@@ -1,0 +1,1 @@
+{"known_bug_types": ["deadlock"], "explanation": "Three transaction types form a circular lock-order dependency: A->B, B->C, C->A. sched_yield() widens the timing window for the deadlock cycle to form."}

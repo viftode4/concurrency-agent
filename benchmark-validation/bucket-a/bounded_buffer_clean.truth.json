@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Bounded buffer with mutex and condition variables; correct synchronization for concurrent producers/consumers.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/inspect/boundedBuffer.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "meta-deadlock on threads ['1', '10', '2', '3', '4', '5', '6', '7', '8', '9']; 1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

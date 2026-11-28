@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["atomicity_violation"],
+  "description": "Non-atomic bank transfers; check-then-modify on balances violates atomicity."
+}

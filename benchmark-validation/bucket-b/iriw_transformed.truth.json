@@ -1,0 +1,19 @@
+{
+  "known_bug_types": [
+    "weak_memory"
+  ],
+  "explanation": "Independent reads of independent writes; two readers may observe two writers' stores in different orders.",
+  "origin_bucket": "B",
+  "origin_source": "litmus/eval/iriw.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "",
+    "genmc": "GenMC: Error: Safety violation!; (0, 13): ERROR prog.c:64",
+    "nidhugg": "Nidhugg: no errors (SC+TSO), traces: 15+15"
+  }
+}

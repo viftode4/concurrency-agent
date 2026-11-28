@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["atomicity_violation"],
+  "description": "Atomicity violation example: non-atomic check and update on shared state."
+}

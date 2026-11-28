@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "data_race"
+  ],
+  "explanation": "Index reservation is mutex-protected but memcpy to shared buffer happens outside the lock, allowing concurrent writes to overlapping slots.",
+  "origin_bucket": "C",
+  "origin_source": "gemini_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs (detected at -O0 but not at -O1 used by oracle)",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

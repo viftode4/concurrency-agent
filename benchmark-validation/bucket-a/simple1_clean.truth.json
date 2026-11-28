@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Two threads increment shared counter under the same mutex; properly synchronized.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/inspect/simple1.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

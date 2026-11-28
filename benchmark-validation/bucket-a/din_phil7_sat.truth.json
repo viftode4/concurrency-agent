@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Dining philosophers with 7 philosophers; circular wait on forks.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/dining-phil/din_phil7_sat.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "bugs detected: deadlock; meta-deadlock on threads ['1', '2', '3', '4', '5', '6', '7']; 5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

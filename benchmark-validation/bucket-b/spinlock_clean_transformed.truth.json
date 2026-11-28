@@ -1,0 +1,17 @@
+{
+  "known_bug_types": [],
+  "explanation": "Correct spinlock using atomic exchange (acquire) and store (release); shared data properly protected.",
+  "origin_bucket": "B",
+  "origin_source": "litmus/ordering-bench/spinlock.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

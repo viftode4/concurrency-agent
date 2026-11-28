@@ -1,0 +1,24 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Producer-consumer starts with num=2. Producer immediately enters cond_wait(empty) since num>0. Consumer decrements num twice then waits on cond_wait(full). Producer wakes, increments num, signals full \u2014 but consumer already exited its loop. On the second producer iteration, num>0 again so producer waits on empty; nobody signals it. Livelock/deadlock depending on schedule.",
+  "origin_bucket": "B",
+  "origin_source": "sctbench/eval/sync02_bad.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_mutex_lock",
+    "wrap_pthread_mutex_unlock",
+    "wrap_pthread_mutex_init",
+    "wrap_pthread_cond_wait",
+    "wrap_pthread_cond_signal",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

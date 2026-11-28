@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Index reservation under mutex ensures each thread writes to a unique buffer region; memcpy targets never overlap despite being outside the lock. Program is clean.",
+  "origin_bucket": "C",
+  "origin_source": "gemini_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

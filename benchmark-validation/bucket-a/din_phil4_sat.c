@@ -1,0 +1,1 @@
+../../sctbench/dining-phil/din_phil4_sat.c

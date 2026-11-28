@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "atomicity_violation"
+  ],
+  "explanation": "Inventory check and decrement occur in separate critical sections; interleaving buyers can make inventory negative despite per-access locking.",
+  "origin_bucket": "C",
+  "origin_source": "codex_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

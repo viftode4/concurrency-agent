@@ -1,0 +1,17 @@
+{
+  "known_bug_types": [],
+  "explanation": "Message-passing pattern with seq_cst ordering; flag and data visibility guaranteed.",
+  "origin_bucket": "B",
+  "origin_source": "litmus/ordering-bench/mp_seqcst.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

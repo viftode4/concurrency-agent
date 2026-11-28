@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "atomicity_violation"
+  ],
+  "explanation": "Concurrent accumulation into shared arithmetic progression state; interleaved updates break expected invariant.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/arithmetic_prog_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

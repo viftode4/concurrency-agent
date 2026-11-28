@@ -1,0 +1,1 @@
+{"known_bug_types": ["data_race"], "explanation": "g_claim() reads and increments g_k without holding a lock, allowing two threads to race and claim the same slot index, causing data corruption."}

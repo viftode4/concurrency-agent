@@ -1,0 +1,54 @@
+# InterleaveSynth Configuration
+# See config.py for all available options and defaults.
+
+[llm]
+backend = "claude-api"    # "claude-api" (SDK, auto-reads OAuth from Claude Code), "claude" (CLI), or "gemini"
+model = "claude-haiku-4-5-20251001"
+temperature = 0.3
+timeout = 600
+max_output_tokens = 16000
+thinking_budget = 10000   # Extended thinking tokens for deep concurrency reasoning (0 = disabled)
+# For claude-api backend, set env vars:
+#   ANTHROPIC_API_KEY=sk-ant-...
+#   ANTHROPIC_BASE_URL=http://localhost:8000/claude/sdk/v1  (optional, for OAuth proxy)
+
+[docker]
+gcc_image = "gcc:13"
+genmc_image = "genmc/genmc:latest"
+nidhugg_image = "nidhugg/nidhugg:latest"
+timeout_per_run = 10
+privileged = true
+
+[pipeline]
+passes = ["tsan", "controlled", "probabilistic"]
+stop_on_first_bug = false
+max_rounds = 3
+
+[passes.tsan]
+runs_per_round = 10
+compiler_flags = "-fsanitize=thread -g -O1"
+
+[passes.controlled]
+runs_per_round = 10
+fallback = "fifo"
+
+[passes.genmc]
+memory_model = "rc11"
+bound = 0
+
+[passes.nidhugg]
+memory_model = "tso"
+unroll = 5
+
+[passes.probabilistic]
+num_samples = 20
+base_seed = 42
+
+[baselines]
+enabled = ["stress", "random_delay", "random_controlled"]
+stress_runs = 50
+random_schedules = 5
+random_seeds = [42, 123, 456]
+
+[evaluation]
+output_dir = "results"

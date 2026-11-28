@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #0d1117;
+  --color-surface: #161b22;
+  --color-border: #30363d;
+  --color-text-primary: #e6edf3;
+  --color-text-dim: #8b949e;
+  --color-accent: #58a6ff;
+  --color-success: #3fb950;
+  --color-danger: #f85149;
+  --color-warning: #d29922;
+  --color-purple: #bc8cff;
+  --color-orange: #d18616;
+  --font-sans: 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+/* Shiki code viewer overrides */
+.shiki {
+  background: transparent !important;
+}
+
+.code-line {
+  display: block;
+  padding: 1px 12px 1px 0;
+  border-left: 3px solid transparent;
+}
+
+.code-line:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.code-line.hl-hint {
+  background: rgba(88, 166, 255, 0.08);
+  border-left-color: var(--color-accent);
+}
+
+.code-line.hl-bug {
+  background: rgba(248, 81, 73, 0.1);
+  border-left-color: var(--color-danger);
+}
+
+.code-line.hl-fix {
+  background: rgba(63, 185, 80, 0.08);
+  border-left-color: var(--color-success);
+}
+
+.code-line.hl-prob {
+  background: rgba(139, 92, 246, 0.08);
+  border-left-color: rgb(139, 92, 246);
+}
+
+.code-line .line-number {
+  color: rgba(110, 118, 129, 0.6);
+  user-select: none;
+  display: inline-block;
+  width: 38px;
+  text-align: right;
+  padding-right: 12px;
+  margin-right: 8px;
+  border-right: 1px solid var(--color-border);
+}
+
+.code-line .annotation {
+  float: right;
+  font-size: 10.5px;
+  font-style: italic;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.85;
+}
+
+.code-line.hl-hint .annotation { color: var(--color-accent); }
+.code-line.hl-bug .annotation { color: var(--color-danger); }
+.code-line.hl-fix .annotation { color: var(--color-success); }
+.code-line.hl-prob .annotation { color: rgb(139, 92, 246); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-text-dim); }
+
+/* Pulse animation for LLM wait */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 1.5s ease-in-out infinite;
+}
+
+/* Resize cursor override */
+body.resizing { cursor: col-resize !important; user-select: none; }
+body.resizing-vertical { cursor: row-resize !important; user-select: none; }
+
+/* Sonner toasts theme override */
+[data-sonner-toaster] {
+  --normal-bg: var(--color-surface) !important;
+  --normal-text: var(--color-text-primary) !important;
+  --normal-border: var(--color-border) !important;
+}

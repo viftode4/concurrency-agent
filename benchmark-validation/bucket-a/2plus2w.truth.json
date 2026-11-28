@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "weak_memory"
+  ],
+  "explanation": "Two-plus-two-writes litmus test; write-write coherence violation under relaxed memory.",
+  "origin_bucket": "A",
+  "origin_source": "litmus/eval/2plus2w.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "",
+    "genmc": "GenMC: Error: Safety violation!; (0, 7): ERROR prog.c:43",
+    "nidhugg": "Nidhugg: no errors (SC+TSO), traces: 3+3"
+  }
+}

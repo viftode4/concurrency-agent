@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "data_race"
+  ],
+  "explanation": "Field g_cfg.threshold is accessed under inconsistent locks (mode lock vs threshold lock), creating a real race despite partial synchronization.",
+  "origin_bucket": "C",
+  "origin_source": "codex_generated",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "bugs detected: data_race; 30 reports in 15/15 runs; 1 unique race locations",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

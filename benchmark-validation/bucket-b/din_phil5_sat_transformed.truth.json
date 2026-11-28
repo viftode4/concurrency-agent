@@ -1,0 +1,21 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Dining philosophers with 5 philosophers; circular wait on forks.",
+  "origin_bucket": "B",
+  "origin_source": "sctbench/dining-phil/din_phil5_sat.c",
+  "transform_chain": [
+    "wrap_pthread_mutex_lock",
+    "wrap_pthread_mutex_unlock",
+    "wrap_pthread_mutex_init",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "bugs detected: deadlock; 5 reports in 15/15 runs",
+    "controlled": "bugs detected: assertion_failure, unknown_crash; meta-deadlock on threads ['2', '3', '4', '5']; 1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

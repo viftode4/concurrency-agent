@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "atomicity_violation"
+  ],
+  "explanation": "Thread 2 updates mOffset and mLength in two separate stores; thread 1 reads both as a single expression, seeing a torn update that causes an out-of-bounds index.",
+  "origin_bucket": "C",
+  "origin_source": "human_authored",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

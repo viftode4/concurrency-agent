@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "Missed-wakeup deadlock: num-- is commented out so the producer increments num but never decrements it. After thread2 signals empty and exits, thread1 re-checks while(num>0), finds it still true, and waits on empty forever with no further signals.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/sync01_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

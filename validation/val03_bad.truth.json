@@ -1,0 +1,1 @@
+{"known_bug_types": ["data_race"], "explanation": "Multiple writer and reader threads access shared head/tail pointers and ring buffer slots without synchronization, causing data races on control variables."}

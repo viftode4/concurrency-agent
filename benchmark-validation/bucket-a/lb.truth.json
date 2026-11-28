@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "weak_memory"
+  ],
+  "explanation": "Load-buffer litmus test; both threads load then store \u2014 relaxed ordering allows causal cycle.",
+  "origin_bucket": "A",
+  "origin_source": "litmus/eval/lb.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "",
+    "genmc": "GenMC: no errors detected",
+    "nidhugg": "Nidhugg: no errors (SC+TSO), traces: 3+3"
+  }
+}

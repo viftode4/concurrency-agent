@@ -1,0 +1,1 @@
+{"known_bug_types": ["data_race"], "explanation": "Multiple races: fn_xfer increments g_xfr without a lock while fn_mn reads it unsynchronized; fn_mn reads all accounts without holding their locks during transfers; TOCTOU between balance check and deduction."}

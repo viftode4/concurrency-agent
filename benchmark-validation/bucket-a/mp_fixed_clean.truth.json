@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Fixed message-passing pattern with correct acquire/release fences; consumer guaranteed to see published data.",
+  "origin_bucket": "A",
+  "origin_source": "litmus/eval/mp_fixed.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

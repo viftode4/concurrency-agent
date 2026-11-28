@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "atomicity_violation"
+  ],
+  "explanation": "Non-atomic check-and-update on shared state; interleaving between check and update breaks invariant.",
+  "origin_bucket": "A",
+  "origin_source": "benchmarks/bugs/atomicity_violation.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "3/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

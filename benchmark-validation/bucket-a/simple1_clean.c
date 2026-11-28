@@ -1,0 +1,1 @@
+../../sctbench/inspect/simple1.c

@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "deadlock"
+  ],
+  "explanation": "ABBA lock-ordering deadlock: 27 threads each acquire locki[i] then attempt lockb[b] where b=(i*2)%NUMBLOCKS. Multiple threads can hold locki[i] and wait for lockb[b] while another holds lockb[b] and waits for locki[i], forming a cycle.",
+  "origin_bucket": "A",
+  "origin_source": "sctbench/eval/fsbench_bad.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "5/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

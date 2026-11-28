@@ -1,0 +1,1 @@
+{"known_bug_types": ["data_race"], "explanation": "Two threads concurrently increment and decrement a shared global without synchronization; non-atomic read-modify-write on g_val creates a data race."}

@@ -1,0 +1,13 @@
+{
+  "known_bug_types": [],
+  "explanation": "Shared counter using atomic fetch_add; inherently race-free at any memory ordering.",
+  "origin_bucket": "A",
+  "origin_source": "litmus/ordering-bench/counter.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "known_bug_types": [
+    "order_violation"
+  ],
+  "explanation": "Thread operations execute in unexpected order due to missing synchronization; use-before-init pattern.",
+  "origin_bucket": "A",
+  "origin_source": "benchmarks/bugs/order_violation.c",
+  "transform_chain": [],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "1/5 runs timed out",
+    "genmc": "",
+    "nidhugg": ""
+  }
+}

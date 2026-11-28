@@ -1,0 +1,4 @@
+{
+  "known_bug_types": ["deadlock"],
+  "description": "Classic ABBA deadlock: two threads acquire two mutexes in opposite order."
+}

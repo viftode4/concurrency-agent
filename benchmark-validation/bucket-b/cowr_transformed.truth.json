@@ -1,0 +1,19 @@
+{
+  "known_bug_types": [
+    "weak_memory"
+  ],
+  "explanation": "Coherence-of-write-read litmus test; reader sees own write but misses other thread's earlier write.",
+  "origin_bucket": "B",
+  "origin_source": "litmus/eval/cowr.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "",
+    "genmc": "GenMC: no errors detected",
+    "nidhugg": "Nidhugg: no errors (SC+TSO), traces: 3+3"
+  }
+}

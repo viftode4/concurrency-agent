@@ -1,0 +1,19 @@
+{
+  "known_bug_types": [
+    "weak_memory"
+  ],
+  "explanation": "Message-passing litmus test; data publication via flag without acquire/release allows consumer to see stale data.",
+  "origin_bucket": "B",
+  "origin_source": "litmus/eval/mp.c",
+  "transform_chain": [
+    "rename_identifiers",
+    "wrap_pthread_create",
+    "wrap_pthread_join"
+  ],
+  "oracle_evidence": {
+    "tsan": "0 reports in 15/15 runs",
+    "controlled": "",
+    "genmc": "GenMC: Error: Safety violation!; (0, 7): ERROR prog.c:44",
+    "nidhugg": "Nidhugg: no errors (SC+TSO), traces: 3+3"
+  }
+}
