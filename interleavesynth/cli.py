@@ -107,19 +107,50 @@ def cmd_run(args) -> None:
         }
         if run_baselines:
             output["baseline_results"] = [r.model_dump() for r in result.baseline_results]
+        errors = _pipeline_errors(result, skip_llm)
+        output["errors"] = errors
         print(json.dumps(output, indent=2, default=str))
+        if errors and not result.any_bug_found:
+            sys.exit(2)
         return
 
     print(f"\n{'=' * 50}")
     print(f"  Pipeline Result: {result.source}")
     print(f"{'=' * 50}")
     for r in result.pass_results:
-        status = "BUG FOUND" if r.bugs_found > 0 else "No bugs"
+        if r.bugs_found > 0:
+            status = "BUG FOUND"
+        elif _llm_never_answered(r):
+            status = f"ERROR: LLM failed in all {r.llm_schema_failures} round(s), nothing was run"
+        else:
+            status = "No bugs"
         print(f"  [{r.strategy}] {status} ({r.total_schedules} schedules, {r.wall_time_s:.1f}s)")
     for r in result.baseline_results:
         status = "BUG FOUND" if r.bugs_found > 0 else "No bugs"
         print(f"  [{r.strategy}] {status} ({r.total_schedules} schedules, {r.wall_time_s:.1f}s)")
     print(f"\nTotal time: {result.wall_time_s:.1f}s")
+    errors = _pipeline_errors(result, skip_llm)
+    if errors and not result.any_bug_found:
+        # A failed backend must not read as a clean "no bugs" result.
+        for e in errors:
+            print(f"  ERROR: {e}", file=sys.stderr)
+        sys.exit(2)
+
+
+def _llm_never_answered(r) -> bool:
+    """True if a pass ran nothing because every LLM call failed."""
+    return r.total_schedules == 0 and getattr(r, "llm_schema_failures", 0) > 0
+
+
+def _pipeline_errors(result, skip_llm: bool) -> list[str]:
+    errors = [
+        f"{r.strategy}: LLM failed in all {r.llm_schema_failures} round(s); no schedules were run"
+        for r in result.pass_results
+        if _llm_never_answered(r)
+    ]
+    if not result.pass_results and not skip_llm:
+        errors.append("no pass produced a result (see the log for 'Pass failed')")
+    return errors
 
 
 def cmd_evaluate(args) -> None:
