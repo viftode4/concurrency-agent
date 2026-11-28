@@ -56,6 +56,11 @@ For a full technical description, see [`docs/architecture.md`](docs/architecture
 - All results below are on **benchmark suites** (SCTBench, Inspect, ConVul CVE models, SV-COMP weak-memory and hand-written litmus tests), not on real-world codebases. On detection, LLM-guided schedules found 36/47 bugs and a random-schedule baseline found 35/47. That is no overall edge; the two find different bugs.
 - Whether it finds races in real projects that plain ThreadSanitizer misses has not yet been shown. Real-code evaluation is ongoing.
 - The LLM backend needs an API key or a local Claude Code login, and every run costs tokens.
+- Known problems on real code (from a 28 Nov 2026 trial on memcached, civetweb and paho.mqtt.c):
+  - it analyses one source file with fixed compiler flags, so multi-file projects have to be merged into one file first;
+  - about 31% of the random-delay baseline's schedule injections did not compile;
+  - the controlled scheduler can hang on real thread pools.
+  On those three known races, plain ThreadSanitizer already found each one in 50 of 50 runs, so the trial could not show any edge either way.
 
 ## Results
 
